@@ -165,10 +165,10 @@ packages:
     dependency: transitive
     description:
       name: cloud_functions
-      sha256: dc03dee69b3e005ff3c7337766d2d0ae32d1b6ec084b87dddc7107c9ffcb038f
+      sha256: "80fdf5de307f81d93982aafde468843f15fa4c438d3976897531948ff1b3a1cd"
       url: "https://pub.dev"
     source: hosted
-    version: "7.1.0"
+    version: "7.2.0"
   cloud_functions_platform_interface:
     dependency: transitive
     description:
@@ -285,10 +285,10 @@ packages:
     dependency: transitive
     description:
       name: firebase_analytics
-      sha256: "164920117bfad80b20f9578bd392585453ba760d7b2e67d3f09325bc566b1417"
+      sha256: "183829a0b387a488fec29c4911bf9a6682b093554361a496f8775750fcbec67f"
       url: "https://pub.dev"
     source: hosted
-    version: "13.1.0"
+    version: "13.2.0"
   firebase_analytics_platform_interface:
     dependency: transitive
     description:
@@ -309,58 +309,58 @@ packages:
     dependency: transitive
     description:
       name: firebase_app_check
-      sha256: "224ace3355e6d1601b4f385cc115f56cca91b75c2b53438ed34d36d8d6d72742"
+      sha256: "7e4287869a4a3c23829bcefb58b09a49545268b2bb9e202cb4ce4688e36f8a7c"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.2"
+    version: "0.5.3"
   firebase_app_check_platform_interface:
     dependency: transitive
     description:
       name: firebase_app_check_platform_interface
-      sha256: "238254f0b35a0ddb85e2ee1a36ca4cb51be48bb90b05b27383fb22f2b5a25885"
+      sha256: "265969f3521eaf004742d741d3c7fca586b164ce06afbe8e9cf49607f5cc6d2b"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.2+4"
+    version: "0.5.3+5"
   firebase_app_check_web:
     dependency: transitive
     description:
       name: firebase_app_check_web
-      sha256: "384282ab3b0265ad738f8c78f45b2109e0c3e011f3858fed7614dfacc77135c4"
+      sha256: b0db9d1da395db028a877d05aa946959b8244cdbb8f9b590e9df6d5123a365bf
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.2+4"
+    version: "0.3.3+5"
   firebase_auth:
     dependency: transitive
     description:
       name: firebase_auth
-      sha256: "8463bcb93f95fa3bc5a479705ea8b41cfd35f637336d8f01c71e4128521c185b"
+      sha256: "3425c2bf76f00c85dad171bc7458f313cfb01bf4f31fe264ca7f499061d1bf18"
       url: "https://pub.dev"
     source: hosted
-    version: "7.1.0"
+    version: "7.2.0"
   firebase_auth_platform_interface:
     dependency: transitive
     description:
       name: firebase_auth_platform_interface
-      sha256: fb464ec9ab078c8821bc0a129f224a33865b2976c08cfd5dd61648b71dbf3543
+      sha256: "5f1a46dcdfe1a3be7bb23347266b21c6a174f39d7081850612a8e892ae859f5e"
       url: "https://pub.dev"
     source: hosted
-    version: "9.2.0"
+    version: "9.3.0"
   firebase_auth_web:
     dependency: transitive
     description:
       name: firebase_auth_web
-      sha256: "0f41af84ce6849fafc731b1ade9b8f2f41f3913f77bb651f915d7208b04ede67"
+      sha256: "47c7a4e1ef98afaa865183cfb5f2758b5e612c924ac0995728e9391b3f4e6b44"
       url: "https://pub.dev"
     source: hosted
-    version: "6.4.0"
+    version: "6.5.0"
   firebase_core:
     dependency: "direct main"
     description:
       name: firebase_core
-      sha256: "1a3a65a71c5a21311a37f3e94fd4aef4c77801a66008a1859b30eb1a8fc1744b"
+      sha256: c57af970f29635c4fc13a444c3785fad17156809641ef8655b5477f8ed5d0e22
       url: "https://pub.dev"
     source: hosted
-    version: "5.2.0"
+    version: "5.3.0"
   firebase_core_platform_interface:
     dependency: transitive
     description:
@@ -373,18 +373,18 @@ packages:
     dependency: transitive
     description:
       name: firebase_core_web
-      sha256: a07d6f21a17472ac34e1013c0ad256eeeabc6efb420ac4ee9871d3cf082cf67c
+      sha256: f4d78f4066719751d5d376e2f1e2a01c063d101f6a1d7deaa873fd4f53bb821b
       url: "https://pub.dev"
     source: hosted
-    version: "4.2.0"
+    version: "4.3.0"
   firebase_crashlytics:
     dependency: transitive
     description:
       name: firebase_crashlytics
-      sha256: "6618fabbf2200f5715439ee4b39f7ea9ebf8b2e931622fad50bd6693cec86d37"
+      sha256: "5163c65560e8fde924d1cbdaa8f530bf70f52fca669804d4ddc3da714fa1ba26"
       url: "https://pub.dev"
     source: hosted
-    version: "6.1.0"
+    version: "6.2.0"
   firebase_crashlytics_platform_interface:
     dependency: transitive
     description:
@@ -397,26 +397,26 @@ packages:
     dependency: transitive
     description:
       name: firebase_data_connect
-      sha256: "7061d0412ccd5743f4de956ea5f084a2866c60157aa4071efb994008fc7451a4"
+      sha256: "005f287a9479cf461c99d8bf7537ab05624694ee086fcaaa484a0f7666adce36"
       url: "https://pub.dev"
     source: hosted
-    version: "0.4.2"
+    version: "0.4.3"
   firebase_messaging:
     dependency: transitive
     description:
       name: firebase_messaging
-      sha256: b971abf6ca94426d4cfc7685d6f97a34d3e1c2fda8e21d0e923d61736a984774
+      sha256: c10481fa2010ce3da8d2ce7bb7f5dd15bdc0a19b487708724176c2f839ebd142
       url: "https://pub.dev"
     source: hosted
-    version: "17.1.0"
+    version: "17.2.0"
   firebase_messaging_platform_interface:
     dependency: transitive
     description:
       name: firebase_messaging_platform_interface
-      sha256: d51e4d1d1b3f575b83d3eff908f567311792601caafb04e63aff2c6ba09b6079
+      sha256: "818989f6b09ca592dfbf5e2015a0028ae0e791b0616b35fb6d06e6f1b61130b6"
       url: "https://pub.dev"
     source: hosted
-    version: "4.12.0"
+    version: "4.12.1"
   firebase_messaging_web:
     dependency: transitive
     description:
@@ -429,18 +429,18 @@ packages:
     dependency: transitive
     description:
       name: firebase_storage
-      sha256: "1794f6b8198415d2705ec5015d6a5490d81ca49635b8bd23fae01d983c4a5ed6"
+      sha256: "1fcf8fb9025221d6180d0984bea67f8967a4126de3854ceaf9707b883335781c"
       url: "https://pub.dev"
     source: hosted
-    version: "14.1.0"
+    version: "14.2.0"
   firebase_storage_platform_interface:
     dependency: transitive
     description:
       name: firebase_storage_platform_interface
-      sha256: de011e8bc949ce2c0a91dd4ccfa3b26ac3a7d721087b9da836f1575ed80ecd42
+      sha256: b400862e718bf8687bdf17a41a130865eef9c7835591b7680616de7c9ca1e115
       url: "https://pub.dev"
     source: hosted
-    version: "6.1.0"
+    version: "6.1.1"
   firebase_storage_web:
     dependency: transitive
     description:
@@ -483,7 +483,7 @@ packages:
     description:
       path: "."
       ref: main
-      resolved-ref: "706160233d2334d110f5ea63a12a373be7f91569"
+      resolved-ref: "679caa92716b5fb9657bd43507aef50ed03e6ec2"
       url: "git@github.com:flutter-es/flutter_conf_backend.git"
     source: git
     version: "0.1.0+1"
@@ -501,7 +501,7 @@ packages:
     description:
       path: "."
       ref: main
-      resolved-ref: "581b7222bdf02912412acad7df315ac7c6d7dd80"
+      resolved-ref: "254a38d3b836ac1a791e77ccaaa9f8233a8c7b3a"
       url: "git@github.com:flutter-es/flutter_conf_core.git"
     source: git
     version: "1.0.0+1"
@@ -604,10 +604,10 @@ packages:
     dependency: "direct main"
     description:
       name: go_router
-      sha256: b86ef3b76bdc2d22b8080d8e09218d22f636150b55eacf45dd203a94113b190a
+      sha256: e6a22be350fee0b36b17cbb9f786fec804d314b9187149353877a575ef25ef2c
       url: "https://pub.dev"
     source: hosted
-    version: "18.2.0"
+    version: "18.2.1"
   google_fonts:
     dependency: "direct main"
     description:
@@ -868,10 +868,10 @@ packages:
     dependency: "direct main"
     description:
       name: material_ui
-      sha256: a18af9f26adffed477925df0217e9a34e0ec932c5a67cc5588a7fa1e21e1cad7
+      sha256: "78e38fa3f51c5210da9f4880a5ced6104286d03bec9852bc36339f204e80c626"
       url: "https://pub.dev"
     source: hosted
-    version: "1.13.0"
+    version: "1.14.0"
   meta:
     dependency: transitive
     description:
@@ -1281,10 +1281,10 @@ packages:
     dependency: transitive
     description:
       name: sqflite_common
-      sha256: "9c86a3eae1164f98b21f57c8aec04830fe77d00f06c042f91cb01eb1d8605015"
+      sha256: e0911e08f2acf12e55bbb411f8a79c2592fa8d27bbb5cd55163ecd80f7644162
       url: "https://pub.dev"
     source: hosted
-    version: "2.5.18"
+    version: "2.5.18+1"
   sqflite_darwin:
     dependency: transitive
     description:
